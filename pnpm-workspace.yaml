@@ -1,11 +1,14 @@
 includeWorkspaceRoot: false
+linkWorkspacePackages: true
 packages:
   - pkg/*
 overrides:
   '@cto.af/unicode-trie-runtime': link:pkg/unicode-trie-runtime
-linkWorkspacePackages: true
+  'typedoc@0.28.20>minimatch': ~10.2.6
+  minimatch: ~11.0.9
+  glob: ~14.0.7
+minimumReleaseAgeExclude:
+  - glob@14.0.7
 auditConfig:
   ignoreGhsas:
-    - GHSA-vfj7-8cjw-p6xm
-minimumReleaseAgeExclude:
-  - '@cto.af/ucd@1.1.6'
+    - GHSA-g3hv-75wg-m249
