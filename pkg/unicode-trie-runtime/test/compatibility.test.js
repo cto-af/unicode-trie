@@ -1,3 +1,4 @@
+/* eslint-disable @stylistic/list-style */
 import {UnicodeTrie} from '../index.js';
 import assert from 'node:assert/strict';
 

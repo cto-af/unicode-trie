@@ -1,3 +1,4 @@
+/* eslint-disable @stylistic/list-style */
 /* eslint-disable @stylistic/no-multi-spaces */
 /* eslint-disable prefer-destructuring */
 import {UnicodeTrie} from '@cto.af/unicode-trie-runtime';
