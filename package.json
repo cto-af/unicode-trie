@@ -36,12 +36,12 @@
   },
   "license": "MIT",
   "devDependencies": {
-    "@cto.af/eslint-config": "7.0.4",
+    "@cto.af/eslint-config": "7.0.6",
     "@cto.af/monopub": "2.0.2",
     "@cto.af/ncurc": "^0.0.3",
     "@cto.af/unicode-trie": "link:pkg/unicode-trie",
     "@cto.af/unicode-trie-runtime": "link:pkg/unicode-trie-runtime",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@typescript/native": "npm:typescript@^7.0.2",
     "eslint": "10.15.0",
     "eslint-plugin-mocha": "12.0.2",
@@ -50,7 +50,7 @@
     "typedoc": "^0.28.20",
     "typescript": "npm:@typescript/typescript6@^6.0.2"
   },
-  "packageManager": "pnpm@12.23.0",
+  "packageManager": "pnpm@12.24.0",
   "engines": {
     "node": ">=22"
   }

@@ -5,10 +5,9 @@ packages:
 overrides:
   '@cto.af/unicode-trie-runtime': link:pkg/unicode-trie-runtime
   'typedoc@0.28.20>minimatch': ~10.2.6
-  minimatch: ~11.0.9
-  glob: ~14.0.7
-minimumReleaseAgeExclude:
-  - glob@14.0.7
+  minimatch: ~11.0.10
+  glob: ~15.0.0
 auditConfig:
   ignoreGhsas:
+    - GHSA-c859-jr93-m5j4
     - GHSA-g3hv-75wg-m249
