@@ -240,8 +240,8 @@ importers:
         specifier: 1.1.6
         version: 1.1.6
       '@cto.af/utils':
-        specifier: 2.0.1
-        version: 2.0.1
+        specifier: 2.1.0
+        version: 2.1.0
       fflate:
         specifier: ^0.8.3
         version: 0.8.3
@@ -416,6 +416,10 @@ packages:
 
   '@cto.af/utils@2.0.1':
     resolution: {integrity: sha512-xJFFlExeyIiMiUuHYT+u9RGrdVy5IqdUZ0bFSPewS3oCf7E6pgauD3A8ss8XkwAV+izHk1Apac2Pand353hWTQ==}
+    engines: {node: '>=22'}
+
+  '@cto.af/utils@2.1.0':
+    resolution: {integrity: sha512-pdzu9vg2Htt+U6Rq0H5GiJDET4UnpgvXKgKzJxc+jhJvPj4dNLrUqfGAvFyzHK25kaBMj+AJo3LjHxd2fMLPMQ==}
     engines: {node: '>=22'}
 
   '@decimalturn/toml-patch@3.3.5':
@@ -3600,6 +3604,8 @@ snapshots:
       '@cto.af/utils': 2.0.1
 
   '@cto.af/utils@2.0.1': {}
+
+  '@cto.af/utils@2.1.0': {}
 
   '@decimalturn/toml-patch@3.3.5': {}
 
