@@ -35,7 +35,7 @@ memory at runtime.
 
 ## Example usage
 
-There is an example in the [examples](examples/) directory showing how to parse
+There is an example in the [examples](https://github.com/cto-af/unicode-trie/tree/main/examples) directory showing how to parse
 a sample UCD data file, create a trie, and use it at runtime.  To run it:
 
 ```sh

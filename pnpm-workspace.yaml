@@ -4,10 +4,12 @@ packages:
   - pkg/*
 overrides:
   '@cto.af/unicode-trie-runtime': link:pkg/unicode-trie-runtime
-  'typedoc@0.28.20>minimatch': ~10.2.6
-  minimatch: ~11.0.10
-  glob: ~15.0.0
-auditConfig:
-  ignoreGhsas:
-    - GHSA-c859-jr93-m5j4
-    - GHSA-g3hv-75wg-m249
+  'typedoc@0.28.20>minimatch': ~11.0.33
+  minimatch: ~11.0.33
+  glob: ~15.0.21
+patchedDependencies:
+  typedoc@0.28.20: patches/typedoc.patch
+minimumReleaseAgeExclude:
+  - '@isaacs/nonrecursive-glob-match@1.1.15'
+  - glob@15.0.21
+  - minimatch@11.0.33

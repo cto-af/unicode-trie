@@ -6,3 +6,7 @@ updates:
       interval: "daily"
     allow:
       - dependency-type: "production"
+    # Only security updates
+    open-pull-requests-limit: 0
+    cooldown:
+      default-days: 7
